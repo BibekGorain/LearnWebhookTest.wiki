@@ -1,4 +1,4 @@
 Welcome to the LearnWebhookTest wiki!
-This is for MS-Azure Webhook Test.\n
-Gollum Event added.\n
+This is for MS-Azure Webhook Test.
+Gollum Event added.
 update!..
